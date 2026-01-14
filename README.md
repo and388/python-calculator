@@ -1,0 +1,1 @@
+this is a calculator project made with python and pyside QTWidget
